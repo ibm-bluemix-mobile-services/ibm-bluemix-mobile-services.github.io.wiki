@@ -82,6 +82,8 @@ Use the IBM® Mobile Client Access for Bluemix® service to protect Node.js, Jav
 ## IBM Push Notifications
 The IBM® Push Notifications for Bluemix® service provides a unified platform to send and manage mobile push notifications that are targeted to iOS and Android platforms. This service manages the mapping of your application users to their devices, device platform, and handles dispatching push notifications to the devices. With this service, you can send broadcasts, unicasts (based on userID, deviceID), and tags (or topics) based on push notifications to your mobile application users.
 
+[Read Bluemix documentation](https://console.ng.bluemix.net/docs/services/mobilepush/index.html)
+
 * HelloPush sample demonstrate a simple case of using the IBM Push Notifications service to send and receive notifications
 	* Swift sample [bms-samples-swift-hellopush](https://github.com/ibm-bluemix-mobile-services/bms-samples-swift-hellopush)
 	* Objective-C sample [bms-samples-ios-hellopush](https://github.com/ibm-bluemix-mobile-services/bms-samples-ios-hellopush)
@@ -98,37 +100,55 @@ The IBM® Push Notifications for Bluemix® service provides a unified platform t
 	* Swift SDK [bluemix-pushnotifications-swift-sdk](https://github.com/ibm-bluemix-mobile-services/bluemix-pushnotifications-swift-sdk)
 
 ## IBM Mobile Analytics
-[link](https://github.com/ibm-bluemix-mobile-services/mfp-clientsdk-android-analyticsspec)
-[link](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-android-analytics)
-[link](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-swift-analytics)
-[link](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-swift-analytics-api)
+The IBM® Mobile Analytics for Bluemix® service provides key app usage and performance insights for mobile app developers and app owners. By using Mobile Analytics app owners and developers can understand what is happening on the "user side", and they can use this insight to build better apps that are hyper-relevant to users and that stand out in the veritable sea of mobile apps.
+
+[Read Bluemix documentation](https://console.ng.bluemix.net/docs/services/mobileanalytics/index.html)
+
+* Client side SDK is used to instrument mobile applications for the IBM Mobile Analytics service in order to collect and send logs and analytics data
+	* Swift SDK [bms-clientsdk-swift-analytics](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-swift-analytics)
+	* Android SDK [bms-clientsdk-android-analytics](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-android-analytics)
+
+* Analytics API is an internal component bundled with BMSCore, there's no need to install it separately
+	* [mfp-clientsdk-android-analyticsspec](https://github.com/ibm-bluemix-mobile-services/mfp-clientsdk-android-analyticsspec)
+	* [bms-clientsdk-swift-analytics-api](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-swift-analytics-api)
 
 ## IBM Object Storage
-[link](https://github.com/ibm-bluemix-mobile-services/bluemix-objectstorage-swift-sdk)
+IBM® Object Storage for Bluemix® provides you with access to a fully provisioned Swift Object Storage account to manage your data. Swift provides a fully distributed, API-accessible storage platform. You can use it directly in your applications or for backups, making it ideal for cost effective, scale-out storage.
+
+[Read Bluemix documentation](https://console.ng.bluemix.net/docs/services/mobileanalytics/index.html)
+
+* Server side SDK is used to communicate with Object Storage 
+	* Swift SDK [bluemix-objectstorage-swift-sdk](https://github.com/ibm-bluemix-mobile-services/bluemix-objectstorage-swift-sdk)
 
 ## Advanced samples
-[link](https://github.com/ibm-bluemix-mobile-services/bms-samples-hellotodo-advanced)
+
+This helloTodoAdvanced sample app contains an Objective-C project, an Android project, a Cordova project, and a Node.js application that communicates with a StrongLoop-based mobile backend created with the MobileFirst™ Services Starter Boilerplate on IBM® Bluemix®. The sample extends the helloTodo application to include:
+
+Authentication with the IBM Mobile Client Access for Bluemix service and Facebook identity provider.
+Node.js modification to securely send push notifications with the IBM Push Notifications for Bluemix service.
+
+* [bms-samples-hellotodo-advanced](https://github.com/ibm-bluemix-mobile-services/bms-samples-hellotodo-advanced)
 
 ## Miscellaneous
-[link](https://github.com/ibm-bluemix-mobile-services/bluemix-simple-http-client-swift)
-[link](https://github.com/ibm-bluemix-mobile-services/bluemix-simple-logger-swift)
-[link](https://github.com/ibm-bluemix-mobile-services/bluemix-generator)
-[link](https://github.com/ibm-bluemix-mobile-services/appbuilder-storecatalog-backend)
-[link](https://github.com/ibm-bluemix-mobile-services/swiftenv-docker)
-[link](https://github.com/ibm-bluemix-mobile-services/appbuilder-storecatalog-client)
+* Simple logger framework to use in server side Swift SDKs [bluemix-simple-logger-swift](https://github.com/ibm-bluemix-mobile-services/bluemix-simple-logger-swift)
+* A networking abstraction layer on top of Kitura-Net framework to be used in server side Swift SDKs [bluemix-simple-http-client-swift](https://github.com/ibm-bluemix-mobile-services/bluemix-simple-http-client-swift)
+* Docker images for various Swift versions on Linux [swiftenv-docker](https://github.com/ibm-bluemix-mobile-services/swiftenv-docker)
+* Useful tool for scaffolding sample backend infrastructure [bluemix-generator](https://github.com/ibm-bluemix-mobile-services/bluemix-generator)
+* [appbuilder-storecatalog-backend](https://github.com/ibm-bluemix-mobile-services/appbuilder-storecatalog-backend)
+* [appbuilder-storecatalog-client](https://github.com/ibm-bluemix-mobile-services/appbuilder-storecatalog-client)
 
 ## Discontinued components
-[link](https://github.com/ibm-bluemix-mobile-services/bms-samples-ios-bluelist)
-[link](https://github.com/ibm-bluemix-mobile-services/bms-samples-android-bluelist)
-[link](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-android-ssoauthmanager)
-[link](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-swift-ssoauthmanager)
-[link](https://github.com/ibm-bluemix-mobile-services/bms-monitoring-sdk-node)
+* [bms-samples-ios-bluelist](https://github.com/ibm-bluemix-mobile-services/bms-samples-ios-bluelist)
+* [bms-samples-android-bluelist](https://github.com/ibm-bluemix-mobile-services/bms-samples-android-bluelist)
+* [bms-clientsdk-android-ssoauthmanager](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-android-ssoauthmanager)
+* [bms-clientsdk-swift-ssoauthmanager](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-swift-ssoauthmanager)
+* [bms-monitoring-sdk-node](https://github.com/ibm-bluemix-mobile-services/bms-monitoring-sdk-node)
 
 ## JSONStore
-[link](https://github.com/ibm-bluemix-mobile-services/jsonstore-ios)
-[link](https://github.com/ibm-bluemix-mobile-services/jsonstore-android)
-[link](https://github.com/ibm-bluemix-mobile-services/jsonstore-javascript)
-[link](https://github.com/ibm-bluemix-mobile-services/jsonstore-cordova)
+* [jsonstore-ios](https://github.com/ibm-bluemix-mobile-services/jsonstore-ios)
+* [jsonstore-android](https://github.com/ibm-bluemix-mobile-services/jsonstore-android)
+* [jsonstore-javascript](https://github.com/ibm-bluemix-mobile-services/jsonstore-javascript)
+* [jsonstore-cordova](https://github.com/ibm-bluemix-mobile-services/jsonstore-cordova)
 
 
 
