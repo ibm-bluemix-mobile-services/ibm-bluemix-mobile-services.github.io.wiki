@@ -6,14 +6,14 @@ Below list outline each of the Bluemix Services you can find open sourced SDKs f
 
 ## Content
 * [Getting Started with Bluemix Mobile Services](#getting-started-with-bluemix-mobile-services)
-* IBM Mobile Client Access
-* IBM Push Notifications
-* IBM Mobile Analytics
-* IBM Object Storage
-* Advanced samples
-* Miscellaneous
-* Discontinued components
-* JSONStore
+* [IBM Mobile Client Access](#ibm-mobile-client-access)
+* [IBM Push Notifications](#ibm-push-notifications)
+* [IBM Mobile Analytics](#ibm-mobile-analytics)
+* [IBM Object Storage](#ibm-object-storage)
+* [Advanced samples](#advanced-samples)
+* [Miscellaneous](#miscellaneous)
+* [Discontinued components](#discontinued-components)
+* [JSONStore](#jsonstore)
 
 ## Getting Started with Bluemix Mobile Services
 
@@ -43,7 +43,7 @@ Below list outline each of the Bluemix Services you can find open sourced SDKs f
 * MobileFirst Services Started boilerplate. For internal use.
 	* [bms-boilerplate](https://github.com/ibm-bluemix-mobile-services/bms-boilerplate)
 
-## Mobile Client Access
+## IBM Mobile Client Access
 
 Use the IBM® Mobile Client Access for Bluemix® service to protect Node.js, Java for Liberty and Swift servers. By instrumenting your server/mobile app with the Mobile Client Access SDK, you can require users to log in to access to requested resources. 
 
@@ -97,13 +97,13 @@ The IBM® Push Notifications for Bluemix® service provides a unified platform t
 * Server side SDK is used to send push notifications
 	* Swift SDK [bluemix-pushnotifications-swift-sdk](https://github.com/ibm-bluemix-mobile-services/bluemix-pushnotifications-swift-sdk)
 
-## Mobile Analytics
+## IBM Mobile Analytics
 [link](https://github.com/ibm-bluemix-mobile-services/mfp-clientsdk-android-analyticsspec)
 [link](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-android-analytics)
 [link](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-swift-analytics)
 [link](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-swift-analytics-api)
 
-## Object Storage
+## IBM Object Storage
 [link](https://github.com/ibm-bluemix-mobile-services/bluemix-objectstorage-swift-sdk)
 
 ## Advanced samples
