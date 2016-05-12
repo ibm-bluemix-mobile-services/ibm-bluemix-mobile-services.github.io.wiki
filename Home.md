@@ -10,6 +10,7 @@ Below list outline each of the Bluemix Services you can find open sourced SDKs f
 * [IBM Push Notifications](#ibm-push-notifications)
 * [IBM Mobile Analytics](#ibm-mobile-analytics)
 * [IBM Object Storage](#ibm-object-storage)
+* [Mobile App Builder](#mobile-app-builder)
 * [Advanced samples](#advanced-samples)
 * [Miscellaneous](#miscellaneous)
 * [Discontinued components](#discontinued-components)
@@ -119,6 +120,9 @@ IBM® Object Storage for Bluemix® provides you with access to a fully provision
 
 * Server side SDK is used to communicate with Object Storage 
 	* Swift SDK [bluemix-objectstorage-swift-sdk](https://github.com/ibm-bluemix-mobile-services/bluemix-objectstorage-swift-sdk)
+	
+## Mobile App Builder
+* The Store Catalog Mobile Backend prepares a Bluemix backend using API Connect, Cloudant NoSQL DB, and Object Storage services on Bluemix [appbuilder-storecatalog-backend](https://github.com/ibm-bluemix-mobile-services/appbuilder-storecatalog-backend)
 
 ## Advanced samples
 
@@ -134,8 +138,6 @@ Node.js modification to securely send push notifications with the IBM Push Notif
 * A networking abstraction layer on top of Kitura-Net framework to be used in server side Swift SDKs [bluemix-simple-http-client-swift](https://github.com/ibm-bluemix-mobile-services/bluemix-simple-http-client-swift)
 * Docker images for various Swift versions on Linux [swiftenv-docker](https://github.com/ibm-bluemix-mobile-services/swiftenv-docker)
 * Useful tool for scaffolding sample backend infrastructure [bluemix-generator](https://github.com/ibm-bluemix-mobile-services/bluemix-generator)
-* [appbuilder-storecatalog-backend](https://github.com/ibm-bluemix-mobile-services/appbuilder-storecatalog-backend)
-* [appbuilder-storecatalog-client](https://github.com/ibm-bluemix-mobile-services/appbuilder-storecatalog-client)
 
 ## Discontinued components
 * [bms-samples-ios-bluelist](https://github.com/ibm-bluemix-mobile-services/bms-samples-ios-bluelist)
