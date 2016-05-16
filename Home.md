@@ -98,7 +98,7 @@ The IBM® Push Notifications for Bluemix® service provides a unified platform t
 	* Cordova BMSPush [bms-clientsdk-cordova-plugin-push](https://github.com/ibm-bluemix-mobile-services/bms-clientsdk-cordova-plugin-push)
 
 * Server side SDK is used to send push notifications
-	* Swift SDK [bluemix-pushnotifications-swift-sdk](https://github.com/ibm-bluemix-mobile-services/bluemix-pushnotifications-swift-sdk)
+	* Swift SDK [bms-pushnotifications-serversdk-swift](https://github.com/ibm-bluemix-mobile-services/bms-pushnotifications-serversdk-swift)
 
 ## IBM Mobile Analytics
 The IBM® Mobile Analytics for Bluemix® service provides key app usage and performance insights for mobile app developers and app owners. By using Mobile Analytics app owners and developers can understand what is happening on the "user side", and they can use this insight to build better apps that are hyper-relevant to users and that stand out in the veritable sea of mobile apps.
@@ -118,8 +118,11 @@ IBM® Object Storage for Bluemix® provides you with access to a fully provision
 
 [Read Bluemix documentation](https://console.ng.bluemix.net/docs/services/mobileanalytics/index.html)
 
-* Server side SDK is used to communicate with Object Storage 
-	* Swift SDK [bluemix-objectstorage-swift-sdk](https://github.com/ibm-bluemix-mobile-services/bluemix-objectstorage-swift-sdk)
+* Server side SDK is used to communicate with Object Storage from Swift based servers
+	* Swift SDK [bluemix-objectstorage-serversdk-swift](https://github.com/ibm-bluemix-mobile-services/bluemix-objectstorage-serversdk-swift)
+
+* Client side SDK is used to communicate with Object Storage from iOS/OSX/WatchOS/tvOS apps
+	* Swift SDK [bluemix-objectstorage-clientsdk-swift](https://github.com/ibm-bluemix-mobile-services/bluemix-objectstorage-clientsdk-swift)
 	
 ## Mobile App Builder
 * The Store Catalog Mobile Backend prepares a Bluemix backend using API Connect, Cloudant NoSQL DB, and Object Storage services on Bluemix [appbuilder-storecatalog-backend](https://github.com/ibm-bluemix-mobile-services/appbuilder-storecatalog-backend)
